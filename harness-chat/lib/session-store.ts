@@ -33,7 +33,10 @@ export interface SessionMeta {
 }
 
 export async function listSessions(): Promise<SessionMeta[]> {
-  const ids = await redis.zrange<string[]>(INDEX_KEY, 0, -1, { rev: true });
+  // Records expire after TTL_SECONDS but stay in the index; skip the ones that can no longer
+  // exist (with an hour's slack for the gap between `zadd`'s score and the record's `set`).
+  const oldest = Date.now() - (TTL_SECONDS + 60 * 60) * 1000;
+  const ids = await redis.zrange<string[]>(INDEX_KEY, "+inf", oldest, { byScore: true, rev: true });
   if (ids.length === 0) return [];
   const [metas, active] = await Promise.all([
     Promise.all(ids.map((id) => redis.get<SessionMeta>(metaKey(id)))),
