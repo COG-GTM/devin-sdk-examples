@@ -40,8 +40,8 @@ settle the question, which `decide` turns into "assign a human".
 ## Prerequisites
 
 - [Bun](https://bun.com) 1.4+
-- A Devin API key (`cog_…`) from
-  [app.devin.ai → Settings → API keys](https://app.devin.ai/settings/api-keys)
+- A Devin personal access token (`cog_…`) from
+  [app.devin.ai → Settings → Devin API → PATs](https://app.devin.ai/settings/devin-api?tab=pats)
 - A repository the tickets are about, that Devin can see — your product, or any repo
   you have connected to Devin
 

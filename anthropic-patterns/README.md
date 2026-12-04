@@ -19,8 +19,8 @@ fully typed `outcome.output` to branch on in plain TypeScript.
 ## Prerequisites
 
 - [Bun](https://bun.com) 1.4+ (runs the TypeScript sources directly)
-- A Devin API key — a personal access token or service-user token (`cog_…`) from
-  [app.devin.ai → Settings → API keys](https://app.devin.ai/settings/api-keys)
+- A Devin personal access token (`cog_…`) from
+  [app.devin.ai → Settings → Devin API → PATs](https://app.devin.ai/settings/devin-api?tab=pats)
 
 ## Setup
 

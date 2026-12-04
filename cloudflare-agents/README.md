@@ -50,7 +50,7 @@ Devin.
 ```sh
 cd cloudflare-agents
 bun install                                       # @cognition-ai/* from npm (the pinned betas)
-echo 'DEVIN_API_KEY=cog_…' > .env                 # app.devin.ai → Settings → API keys
+echo 'DEVIN_API_KEY=cog_…' > .env                 # personal access token: app.devin.ai → Settings → Devin API → PATs
 bun run start                                     # http://localhost:5173
 ```
 
