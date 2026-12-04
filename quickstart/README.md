@@ -53,9 +53,14 @@ the cloud's and the CLI's different wire encodings look the same.
 ```sh
 cd quickstart
 bun install                  # @cognition-ai/sdk from npm (the pinned beta)
-export DEVIN_API_KEY=cog_…   # app.devin.ai → Settings → API keys
+export DEVIN_API_KEY=cog_…   # personal access token: app.devin.ai → Settings → Devin API → PATs
 bun run stream
 ```
+
+Both cloud and `--local` runs need `DEVIN_API_KEY`; without it, either program stops with
+`DevinError: No API key`. Use a personal access token from the **PATs** tab: cloud sessions
+connect to Devin's [ACP endpoint](https://docs.devin.ai/api-reference/acp#authentication),
+which authenticates with PATs, and an invalid token fails there with HTTP 403.
 
 ## Where next
 
