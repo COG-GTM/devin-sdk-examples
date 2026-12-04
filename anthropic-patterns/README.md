@@ -21,7 +21,7 @@ fully typed `outcome.output` to branch on in plain TypeScript.
 - [Bun](https://bun.com) 1.4+ (runs the TypeScript sources directly)
 - A Devin personal access token (`cog_…`) from
   [app.devin.ai → Settings → Devin API → PATs](https://app.devin.ai/settings/devin-api?tab=pats)
-  (a service-user key also works if your enterprise account has
+  (for cloud runs, a service-user key also works if your enterprise account has
   [ACP access for service users](https://docs.devin.ai/api-reference/acp#authentication))
 
 ## Setup
