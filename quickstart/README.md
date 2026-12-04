@@ -60,7 +60,8 @@ bun run stream
 Both cloud and `--local` runs need `DEVIN_API_KEY`; without it, either program stops with
 `DevinError: No API key`. Use a personal access token from the **PATs** tab: cloud sessions
 connect to Devin's [ACP endpoint](https://docs.devin.ai/api-reference/acp#authentication),
-which authenticates with PATs, and an invalid token fails there with HTTP 403.
+which authenticates with PATs; an invalid token stops a cloud run with
+`DevinError: Authentication to wss://api.devin.ai/acp/live failed`.
 
 ## Where next
 
