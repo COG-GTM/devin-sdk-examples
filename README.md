@@ -5,13 +5,13 @@
 Runnable examples for the [Devin SDK](https://www.npmjs.com/package/@cognition-ai/sdk)
 (`@cognition-ai/sdk`) and the [AI SDK harness adapter](https://www.npmjs.com/package/@cognition-ai/harness-devin)
 (`@cognition-ai/harness-devin`). Each folder is a standalone project with its own README:
-clone, `bun install` inside the example, bring a Devin API key, and run.
+clone, `bun install` inside the example, bring a Devin personal access token, and run.
 
 ```sh
 git clone https://github.com/COG-GTM/devin-sdk-examples
 cd devin-sdk-examples/<example>
 bun install
-export DEVIN_API_KEY=cog_…   # from app.devin.ai → Settings → API keys
+export DEVIN_API_KEY=cog_…   # personal access token: app.devin.ai → Settings → Devin API → PATs
 ```
 
 | Example                                  | What it shows                                                                                                                                                                                                                                                                                                         |

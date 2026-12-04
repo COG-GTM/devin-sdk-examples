@@ -37,7 +37,7 @@ bun add @cognition-ai/sdk@beta       # or: npm i @cognition-ai/sdk@beta
 ## 2. Authentication and environment variables
 
 Both modes authenticate with a Devin personal access token (`cog_…`, from app.devin.ai →
-Settings → API keys).
+Settings → Devin API → PATs).
 
 | Variable         | Used by       | Meaning                                                                                                  |
 | ---------------- | ------------- | -------------------------------------------------------------------------------------------------------- |

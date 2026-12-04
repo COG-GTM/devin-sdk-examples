@@ -80,7 +80,7 @@ bun install        # @cognition-ai/sdk from npm (the pinned beta)
 ## Run
 
 ```sh
-export DEVIN_API_KEY=cog_…      # app.devin.ai → Settings → API keys
+export DEVIN_API_KEY=cog_…      # personal access token: app.devin.ai → Settings → Devin API → PATs
 bun run dev                     # http://localhost:3211
 ```
 
